@@ -3,7 +3,7 @@ import json, datetime, os
 B="https://freelancermeer.github.io"; D=os.path.dirname(os.path.abspath(__file__)); F="%a, %d %b %Y %H:%M:%S +0000"
 now=datetime.datetime.now(datetime.timezone.utc)
 due=[i for i in json.load(open(os.path.join(D,"schedule2.json"))) if datetime.datetime.fromisoformat(i["at"])<=now]
-seed={"n":1000,"at":"2026-12-09T21:00:00+00:00","title":"Cozy living room"}
+seed={"n":650,"at":"2026-12-09T21:00:00+00:00","title":"Cozy living room"}
 body="".join(f'<item><title>{i["title"]} ideas for small homes</title><link>{B}/t/{i["n"]}.html</link><guid isPermaLink="true">{B}/t/{i["n"]}.html</guid>'
   f'<description>{i["title"]} inspiration for small homes and apartments.</description>'
   f'<pubDate>{datetime.datetime.fromisoformat(i["at"]).strftime(F)}</pubDate><enclosure url="{B}/img/{i["n"]}.jpg" type="image/jpeg" length="0"/></item>\n'
