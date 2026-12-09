@@ -1,6 +1,5 @@
 name: release pins
 on:
-  schedule: [{cron: "*/10 * * * *"}]
   workflow_dispatch:
 permissions: {contents: write, actions: write}
 concurrency: {group: release}
@@ -16,10 +15,10 @@ jobs:
           end=$(( $(date +%s) + 330*60 ))
           while [ $(date +%s) -lt $end ]; do
             git pull -q --rebase || true
-            python3 hourly/release.py
-            git add albato-cat-test.xml
+            python3 hourly/release2.py
+            git add fm-feed.xml
             git diff --cached --quiet || (git commit -qm "release pins" && git push -q)
-            [ $(date -u +%H%M) -gt 1630 ] && [ "$(date -u +%Y%m%d)" = 20261209 ] && exit 0
+            [ $(date +%s) -gt $(date -d "2026-12-10T22:50:00Z" +%s) ] && exit 0
             sleep 240
           done
           gh workflow run release.yml -R ${{ github.repository }}
