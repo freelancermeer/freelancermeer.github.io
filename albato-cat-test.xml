@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:pin="https://freelancermeer.github.io/ns/pin"><channel><title>Board field test</title><link>https://freelancermeer.github.io/</link><description>Board field test</description>
-<item><title>Board field test #3730</title><link>https://freelancermeer.github.io/t/3730.html</link><guid isPermaLink="true">https://freelancermeer.github.io/t/3730.html</guid><description>Board field test.</description><category>870109659197752508</category><pin:board>870109659197752508</pin:board><author>870109659197752508</author><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate><enclosure url="https://freelancermeer.github.io/img/3730.jpg" type="image/jpeg" length="0"/></item>
+<rss version="2.0"><channel><title>Hourly test</title><link>https://freelancermeer.github.io/</link><description>Hourly release test</description>
+<item><title>Board field test #3730</title><link>https://freelancermeer.github.io/t/3730.html</link><guid isPermaLink="true">https://freelancermeer.github.io/t/3730.html</guid><description>Board field test.</description><category>870109659197752508</category><pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate><enclosure url="https://freelancermeer.github.io/img/3730.jpg" type="image/jpeg" length="0"/></item>
 </channel></rss>
