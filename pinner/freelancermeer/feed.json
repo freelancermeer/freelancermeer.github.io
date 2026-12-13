@@ -1,0 +1,12 @@
+{
+ "account": "freelancermeer",
+ "csvs": [
+  "https://freelancermeer.github.io/pinner/freelancermeer/day1.csv",
+  "https://freelancermeer.github.io/pinner/freelancermeer/day2.csv",
+  "https://freelancermeer.github.io/pinner/freelancermeer/day3.csv",
+  "https://freelancermeer.github.io/pinner/freelancermeer/day4.csv",
+  "https://freelancermeer.github.io/pinner/freelancermeer/day5.csv",
+  "https://freelancermeer.github.io/pinner/freelancermeer/day6.csv",
+  "https://freelancermeer.github.io/pinner/freelancermeer/day7.csv"
+ ]
+}
