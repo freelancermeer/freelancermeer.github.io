@@ -1,7 +1,13 @@
 {
  "account": "johnhernandezgs551862",
+ "daily_limit": 20,
  "csvs": [
-  "https://freelancermeer.github.io/pinner/johnhernandezgs551862/week1.csv",
-  "https://freelancermeer.github.io/pinner/johnhernandezgs551862/week2.csv"
+  "https://freelancermeer.github.io/pinner/johnhernandezgs551862/day01.csv",
+  "https://freelancermeer.github.io/pinner/johnhernandezgs551862/day02.csv",
+  "https://freelancermeer.github.io/pinner/johnhernandezgs551862/day03.csv",
+  "https://freelancermeer.github.io/pinner/johnhernandezgs551862/day04.csv",
+  "https://freelancermeer.github.io/pinner/johnhernandezgs551862/day05.csv",
+  "https://freelancermeer.github.io/pinner/johnhernandezgs551862/day06.csv",
+  "https://freelancermeer.github.io/pinner/johnhernandezgs551862/day07.csv"
  ]
 }

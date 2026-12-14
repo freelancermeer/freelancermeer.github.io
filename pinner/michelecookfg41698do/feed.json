@@ -1,7 +1,13 @@
 {
  "account": "michelecookfg41698do",
+ "daily_limit": 20,
  "csvs": [
-  "https://freelancermeer.github.io/pinner/michelecookfg41698do/week1.csv",
-  "https://freelancermeer.github.io/pinner/michelecookfg41698do/week2.csv"
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day01.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day02.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day03.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day04.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day05.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day06.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day07.csv"
  ]
 }
