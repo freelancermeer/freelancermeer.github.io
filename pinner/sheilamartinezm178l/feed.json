@@ -3,8 +3,6 @@
  "daily_limit": 600,
  "csvs": [
   "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day01-1.csv",
-  "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day01-2.csv",
-  "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day01-3.csv",
   "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day02-1.csv",
   "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day02-2.csv",
   "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day02-3.csv",
@@ -22,6 +20,9 @@
   "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day06-3.csv",
   "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day07-1.csv",
   "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day07-2.csv",
-  "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day07-3.csv"
+  "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day07-3.csv",
+  "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day08-1.csv",
+  "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day08-2.csv",
+  "https://freelancermeer.github.io/pinner/sheilamartinezm178l/day08-3.csv"
  ]
 }
