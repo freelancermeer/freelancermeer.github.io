@@ -1,12 +1,12 @@
 {
  "account": "pinnertest05",
  "daily_limit": 20,
- "built": "2026-12-22T23:36:05+00:00",
+ "built": "2026-12-22T23:40:10+00:00",
  "csvs": [
   "https://freelancermeer.github.io/feeds/pinnertest05/00008-4194c846.csv",
   "https://freelancermeer.github.io/feeds/pinnertest05/00015-d52f2f93.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest05/00022-808b5939.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest05/00023-3e2d823d.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest05/00024-03945e07.csv"
+  "https://freelancermeer.github.io/feeds/pinnertest05/00025-26dcc314.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest05/00026-3b3141c8.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest05/00027-560a7384.csv"
  ]
 }
