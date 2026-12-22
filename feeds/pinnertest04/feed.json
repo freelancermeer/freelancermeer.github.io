@@ -1,17 +1,15 @@
 {
  "account": "pinnertest04",
  "daily_limit": 250,
- "built": "2026-12-22T23:18:48+00:00",
+ "built": "2026-12-22T23:21:05+00:00",
  "csvs": [
-  "https://freelancermeer.github.io/feeds/pinnertest04/00001-97ae8b40.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest04/00002-9ed86f79.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest04/00003-e9ebb43c.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest04/00004-97abdadd.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest04/00005-e0269d06.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest04/00006-10db04f3.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest04/00007-9db7e66a.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest04/00008-59df35af.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest04/00009-03e216fa.csv",
-  "https://freelancermeer.github.io/feeds/pinnertest04/00010-f5264b20.csv"
+  "https://freelancermeer.github.io/feeds/pinnertest04/00011-87ec66da.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest04/00012-f4ab6a70.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest04/00013-018c03c8.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest04/00014-7239599f.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest04/00015-dd3857d1.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest04/00016-f7edcd76.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest04/00017-0a2721d1.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest04/00018-491c4ae1.csv"
  ]
 }
