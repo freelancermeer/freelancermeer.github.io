@@ -1,0 +1,11 @@
+{
+ "account": "pinnertest07",
+ "daily_limit": 200,
+ "built": "2026-12-22T23:18:48+00:00",
+ "csvs": [
+  "https://freelancermeer.github.io/feeds/pinnertest07/00001-042d462d.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest07/00002-8e713aff.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest07/00003-2dce5d27.csv",
+  "https://freelancermeer.github.io/feeds/pinnertest07/00004-77c97658.csv"
+ ]
+}
