@@ -1,0 +1,25 @@
+{
+ "account": "michelecookfg41698do",
+ "daily_limit": 20,
+ "built": "2026-12-25T09:05:19+00:00",
+ "csvs": [
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day01.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day02.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day03.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day04.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day05.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day06.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day07.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day09.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day10.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day11.csv",
+  "https://freelancermeer.github.io/pinner/michelecookfg41698do/day12.csv",
+  "https://freelancermeer.github.io/feeds/michelecookfg41698do/00001-1285f448.csv",
+  "https://freelancermeer.github.io/feeds/michelecookfg41698do/00002-e3342395.csv",
+  "https://freelancermeer.github.io/feeds/michelecookfg41698do/00003-db3ad2ea.csv",
+  "https://freelancermeer.github.io/feeds/michelecookfg41698do/00004-4993907d.csv",
+  "https://freelancermeer.github.io/feeds/michelecookfg41698do/00005-5edd7827.csv",
+  "https://freelancermeer.github.io/feeds/michelecookfg41698do/00006-a382e7b0.csv",
+  "https://freelancermeer.github.io/feeds/michelecookfg41698do/00007-f8ab3e31.csv"
+ ]
+}

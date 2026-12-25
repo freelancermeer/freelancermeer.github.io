@@ -1,0 +1,24 @@
+{
+ "account": "donaldjoneswd382505e",
+ "daily_limit": 40,
+ "built": "2026-12-25T09:05:19+00:00",
+ "csvs": [
+  "https://freelancermeer.github.io/pinner/donaldjoneswd382505e/day01.csv",
+  "https://freelancermeer.github.io/pinner/donaldjoneswd382505e/day02.csv",
+  "https://freelancermeer.github.io/pinner/donaldjoneswd382505e/day03.csv",
+  "https://freelancermeer.github.io/pinner/donaldjoneswd382505e/day04.csv",
+  "https://freelancermeer.github.io/pinner/donaldjoneswd382505e/day05.csv",
+  "https://freelancermeer.github.io/pinner/donaldjoneswd382505e/day06.csv",
+  "https://freelancermeer.github.io/pinner/donaldjoneswd382505e/day07.csv",
+  "https://freelancermeer.github.io/pinner/donaldjoneswd382505e/day09.csv",
+  "https://freelancermeer.github.io/pinner/donaldjoneswd382505e/day10.csv",
+  "https://freelancermeer.github.io/feeds/donaldjoneswd382505e/00001-e567f86a.csv",
+  "https://freelancermeer.github.io/feeds/donaldjoneswd382505e/00002-4fd4fa36.csv",
+  "https://freelancermeer.github.io/feeds/donaldjoneswd382505e/00003-c0186322.csv",
+  "https://freelancermeer.github.io/feeds/donaldjoneswd382505e/00004-881671a1.csv",
+  "https://freelancermeer.github.io/feeds/donaldjoneswd382505e/00005-3c6d977d.csv",
+  "https://freelancermeer.github.io/feeds/donaldjoneswd382505e/00006-aeb5bf89.csv",
+  "https://freelancermeer.github.io/feeds/donaldjoneswd382505e/00007-9e789c07.csv",
+  "https://freelancermeer.github.io/feeds/donaldjoneswd382505e/00008-89ca54a4.csv"
+ ]
+}
